@@ -2,9 +2,9 @@
 
 ## Install or upgrade on Windows
 
-1. Open the [0.2.0 release](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.2.0) while signed in to GitHub with repository access.
-2. Download and run `Goblinator-Setup-0.2.0-x64.exe`. Choose an installation directory and open **Goblinator** from the Start menu. The release also provides a SHA-256 checksum. Run `Get-FileHash .\Goblinator-Setup-0.2.0-x64.exe -Algorithm SHA256` in PowerShell and compare the digest with the release checksum.
-3. Use the installer to upgrade. The workbench uses the existing local profile. To remove the application, go to **Settings → Apps → Installed apps** and choose **Goblinator**. The profile and addon folders are kept.
+1. Open the [0.3.0 release](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.0) on GitHub.
+2. Download `Goblinator-Setup-0.3.0-x64.exe` and its `.sha256` file. From the download folder in PowerShell, run `Get-FileHash .\Goblinator-Setup-0.3.0-x64.exe -Algorithm SHA256` and compare the digest with the first field in the checksum file.
+3. Close any open Goblinator windows, run setup, and open **Goblinator** from Start. The unsigned installer upgrades the app using the existing profile. To remove the application, go to **Settings → Apps → Installed apps** and choose **Goblinator**. The profile and addon folders are kept.
 
 ## Open the bundled sample
 

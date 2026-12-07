@@ -8,11 +8,11 @@ These target settings are pinned to source snapshots. Changing the target contro
 
 | Target | Pinned build | Interface | Bundled offline API catalog |
 | --- | --- | --- | --- |
-| WoW Forever | `1.60.1.71139` | `16001` | Available |
-| Retail | `12.1.7.71238` | `120107` | Unavailable |
-| Mists Classic | `5.5.4.71089` | `50504` | Available |
-| Classic Era | `1.15.9.70576` | `11509` | Unavailable |
-| Burning Crusade Anniversary | `2.5.6.70577` | `20506` | Unavailable |
+| WoW Forever | `1.60.1.71139` | `16001` | 10,260 declarations |
+| Retail | `12.1.7.71238` | `120107` | 10,341 declarations |
+| Mists Classic | `5.5.4.71089` | `50504` | 7,435 declarations |
+| Classic Era | `1.15.9.70576` | `11509` | 7,436 declarations |
+| Burning Crusade Anniversary | `2.5.6.70577` | `20506` | 7,436 declarations |
 
 ## Check the manifest and file order
 
@@ -20,10 +20,16 @@ Open `StudioFixture.xml` or the addon's TOC and expand **Addon project** in Live
 
 ## Look up WoW APIs
 
-Open **Assistant Settings → WoW API lookup** and enter a symbol such as `UnitHealth`, an event such as `ADDON_LOADED`, or a namespace such as `C_Spell`. The page shows the current task target. **Look up API** works offline before a model is configured. Exact-build results include the signature, source link, and annotations for any documented restrictions. Forever `1.60.1.71139` and Mists Classic `5.5.4.71089` have bundled catalogs. Other profiles report when exact-build evidence is unavailable.
+Open **Assistant Settings → WoW Reference**. Enter a symbol such as `UnitHealth`, an event such as `ADDON_LOADED`, or a namespace such as `C_Spell`. **Look up API** searches the current task target offline and shows signatures, pinned source links, and documented restrictions.
+
+Select a second client and choose **Compare exact symbol**. Try comparing `UnitHealth` on Forever and Classic Era. The results show the declaration for each pinned build and identify differences or unresolved evidence. **Development guides** searches bundled workflows, including SavedVariables and native UI.
+
+[[https://github.com/scarecr0w12/Goblinator/blob/v0.3.0/docs/wiki/media/wow-reference.png|alt=Goblinator WoW Reference showing the bundled build coverage and an API lookup]]
 
 The assistant includes a bounded set of declarations from the lookup field, named symbols in the prompt, and calls in the Lua files you selected for editing. **API references used in this request** shows the evidence attached to the request. Clear the lookup field to omit that explicit query from later requests.
 
 **Proposed Lua API references** identifies direct calls and literal event registrations in the changed Lua files. **Preview source API references** checks the actual Lua sources passed to the simulator, including editor buffers and proposal overlays. Both show build-pinned declarations and identify unresolved references. Read **Lua output** for the separate result of running an interaction in the simulator.
+
+Use the linked declarations to check the build's documented contract. Templates, addon permissions, and runtime behavior require further source review or testing. [Coverage and catalog sources](https://github.com/scarecr0w12/Goblinator/blob/v0.3.0/docs/assistant-research.md#api-evidence-hierarchy)
 
 [Wiki home](https://github.com/scarecr0w12/Goblinator/wiki/Home)

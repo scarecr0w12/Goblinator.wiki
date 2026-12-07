@@ -1,6 +1,6 @@
 # Assistant
 
-[[https://github.com/scarecr0w12/Goblinator/blob/main/docs/wiki/media/assistant-settings.png|alt=Full-screen app showing Assistant Settings in the editor beside chat and Live View]]
+[[https://github.com/scarecr0w12/Goblinator/blob/v0.3.0/docs/wiki/media/assistant-guidance.png|alt=Goblinator Assistant Settings showing the bundled combat and restricted data skill]]
 
 1. Select **LLM Assistant** in the left activity bar to open its full-height sidebar. The **LLM Assistant** button in Live View and **Goblinator: Open LLM Assistant** in the command palette open the same sidebar. Live View can stay open on the right.
 2. Select the gear in the chat header or run **Goblinator: Open Assistant Settings**. On **Connection**, choose a provider and enter its base URL, model ID, and API key. Presets cover OpenAI, Anthropic, Google Gemini, Ollama, and OpenRouter. Select **OpenAI-compatible** to use another compatible endpoint. For a local Ollama installation use `http://127.0.0.1:11434/v1` and a model you have installed. Hosted endpoints require HTTPS.
@@ -14,18 +14,19 @@ Chat responses stream by default for OpenAI-compatible and Anthropic connections
 
 ## Configure the assistant
 
-Open **Assistant Settings → Library**, choose a category, and save a new setting or select an existing one to edit it. Settings are stored in the Goblinator user profile. Provider profiles save endpoint and model information. Agents, rules, skills, and prompt templates can apply to all workspaces or one selected workspace. Use **Use open Markdown file** to load text from the active editor for review before saving, including an existing `SKILL.md`, project rule, agent instructions, or saved prompt.
+Use **Connection** for provider profiles, **Guidance** for reusable instructions, **Tools & MCP** for tool and server settings, and **WoW Reference** for offline API and guide search. **Task** controls the next request.
 
 | Setting | How it is used |
 | --- | --- |
 | Providers | On **Connection**, choose a saved connection and enter its session API key if required. **Test connection** tests the selected model. |
-| Agents | On **Task**, choose a built-in or custom specialization in **Agent**. A custom agent can open a designated Ask, Build, or Edit mode and supply task guidance. |
-| Rules | Enabled rules apply in their configured scope. See active rules in **Task → Context and tools**. |
-| Skills | Select up to four saved Markdown skills in **Task → Context and tools**. |
-| Prompts | On **Task**, select a prompt template and click **Use prompt** to insert it at the caret. Edit the text before sending. |
-| MCP servers | Save a Streamable HTTP URL or an absolute local executable path and arguments. **Inspect saved server** lists its tools. Select individual names and save the allowed list. |
+| Agents | Choose one of six bundled agents or a custom specialization on **Task**. A custom agent can open an Ask, Build, or Edit task. |
+| Rules | The three bundled rules cover target evidence, source boundaries, and verification. Enabled custom rules apply in their configured scope. See active rules under **Task → Context and tools**. |
+| Skills | Browse eleven bundled workflows in **Guidance → Skills** and select up to four bundled or custom skills under **Task → Context and tools**. |
+| Prompts | Choose one of six bundled templates or a custom prompt on **Task**, then click **Use prompt** to insert editable text at the caret. |
 
-To use MCP for a request, select the server in **Task → Context and tools**, enter a token if needed, and check **Allow this server’s listed tools for the next request**. You can also independently enable **WoW API tool calls** for a model that supports function calling. **Request activity** shows applied guidance and tool calls. Tools receive model-supplied arguments, so approve servers and tools appropriate to the task. Keep API keys and MCP tokens in the session fields. A local stdio server runs as a separate process under your desktop account.
+Filter a Guidance category to find a bundled entry and read its instructions and sources. Select **Customize a copy** to create an editable version. Give custom entries global or workspace scope. **Use open Markdown file** imports the text of the active document for review before saving, including a `SKILL.md`, project rule, agent instructions, or prompt.
+
+For built-in tools, external MCP servers, and the packaged Goblinator MCP server, follow [Tools and MCP](https://github.com/scarecr0w12/Goblinator/wiki/Tools-and-MCP).
 
 ## Try an Ask request
 

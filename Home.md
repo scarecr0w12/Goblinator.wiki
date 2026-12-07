@@ -20,4 +20,4 @@ Goblinator is a Windows workbench for designing and testing World of Warcraft ad
 
 Screenshots and GIFs show the packaged Windows app at full screen using disposable sample projects. Assistant demonstrations use a local mock model. The examples run in Goblinator's offline simulator.
 
-[Download 0.3.1](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.1) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.1/CHANGELOG.md#031---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)
+[Download 0.3.2](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.2) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.2/CHANGELOG.md#032---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)

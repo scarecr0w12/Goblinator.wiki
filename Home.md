@@ -1,6 +1,6 @@
 # Goblinator user wiki
 
-Goblinator 0.3.0 is a Windows workbench for designing and testing World of Warcraft addons. Start with a local addon folder or the bundled sample. Use WoW Reference and browse bundled guidance offline, or add a model connection to use the assistant.
+Goblinator is a Windows workbench for designing and testing World of Warcraft addons. Start with a local addon folder or the bundled sample. Use WoW Reference and browse bundled guidance offline, or add a model connection to use the assistant.
 
 [[https://github.com/scarecr0w12/Goblinator/blob/main/docs/wiki/media/projects.png|alt=Goblinator Projects in full-screen mode, with recent projects and choices to create or open an addon]]
 
@@ -20,4 +20,4 @@ Goblinator 0.3.0 is a Windows workbench for designing and testing World of Warcr
 
 Screenshots and GIFs show the packaged Windows app at full screen using disposable sample projects. Assistant demonstrations use a local mock model. The examples run in Goblinator's offline simulator.
 
-[Download 0.3.0](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.0) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.0/CHANGELOG.md#030---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)
+[Download 0.3.1](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.1) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.1/CHANGELOG.md#031---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)

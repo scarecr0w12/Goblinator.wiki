@@ -1,4 +1,4 @@
-**Goblinator 0.3.0**
+**Goblinator 0.3.1**
 
 - [Wiki home](https://github.com/scarecr0w12/Goblinator/wiki/Home)
 - [Getting started](https://github.com/scarecr0w12/Goblinator/wiki/Getting-started)
@@ -15,6 +15,6 @@
 
 **Project**
 
-- [Download Goblinator](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.0)
+- [Download Goblinator](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.1)
 - [Report an issue](https://github.com/scarecr0w12/Goblinator/issues/new/choose)
 - [Ask a question](https://github.com/scarecr0w12/Goblinator/discussions/categories/q-a)

@@ -21,4 +21,21 @@ Open **File → Open Project…** to return to the project picker. For a clean a
 
 [Source builds and Windows packaging](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md)
 
+## Try the RC.3 development preview
+
+The public 0.3.2 download above is the stable release. To build RC.3 from its tested revision, follow the [Windows build and development-signing instructions](https://github.com/scarecr0w12/Goblinator/blob/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/build-and-release.md). A development signature can show an unknown-publisher warning on Windows. To use the same source revision as the qualification report:
+
+```powershell
+git clone --branch codex/setup-wizard https://github.com/scarecr0w12/Goblinator.git
+Set-Location Goblinator
+git switch --detach 54c93cbc873801d6d8914d7e7e6d7c24d74d8a61
+Set-Location spikes/theia-desktop
+npm ci
+npm run package:windows -- -DevelopmentSign
+```
+
+![Goblinator's themed Windows setup welcome page](https://raw.githubusercontent.com/scarecr0w12/Goblinator/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/wiki/media/rc3-installer.png)
+
+Leave **Open Goblinator to set up a workspace** checked on the finish page. In Goblinator, create a starter or import the folder containing your addon’s TOC, choose a WoW target, and select optional LLM setup if desired.
+
 [Wiki home](https://github.com/scarecr0w12/Goblinator/wiki/Home)

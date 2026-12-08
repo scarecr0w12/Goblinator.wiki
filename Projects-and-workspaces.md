@@ -8,6 +8,10 @@ Use **New addon project** to enter an addon name, a WoW target, and an existing 
 
 To work with companion addons together, use **File → Add Folder to Workspace…**, then **File → Save Workspace As…**. The next time you open the saved file, its folders appear together in Explorer. Goblinator remembers the Live View target for the selected folder or saved workspace. Starting with an explicit folder or workspace file argument opens it directly.
 
+## Import an addon in RC.3
+
+Choose **Import addon**, browse to the development folder that contains its matching TOC, and select the WoW target. **Import and open** opens the source in place. If you want a model connection, select **Set up an LLM connection after opening**. For Questie and other addons that require sibling folders, open their shared AddOns parent to make both visible to Live View.
+
 ## Create a small addon
 
 Choose **New addon project**, enter `QuestChecklist` as the addon name, pick **WoW Forever** as the target, and select a writable parent folder. Choose **Create and open**. The new folder contains `QuestChecklist.toc`, `QuestChecklist.lua`, and `QuestChecklist.xml`. Open the XML in Explorer and continue with [the designer](https://github.com/scarecr0w12/Goblinator/wiki/FrameXML-designer).

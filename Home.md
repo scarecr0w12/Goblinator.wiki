@@ -8,6 +8,8 @@ Goblinator is a Windows workbench for designing and testing World of Warcraft ad
 | --- | --- |
 | Install, upgrade, or open the bundled sample | [Getting started](https://github.com/scarecr0w12/Goblinator/wiki/Getting-started) |
 | Create an addon, switch projects, or open several addons together | [Projects and workspaces](https://github.com/scarecr0w12/Goblinator/wiki/Projects-and-workspaces) |
+| Stage, commit, pull or push an addon with GitHub (RC.3) | [GitHub source control](https://github.com/scarecr0w12/Goblinator/wiki/GitHub-source-control) |
+| Review and upload an addon release, or update its metadata (RC.3) | [Publish to CurseForge](https://github.com/scarecr0w12/Goblinator/wiki/Publish-to-CurseForge) |
 | Create, move, and wire FrameXML controls | [FrameXML designer](https://github.com/scarecr0w12/Goblinator/wiki/FrameXML-designer) |
 | Run callbacks, slash commands, and simulated startup events | [Lua preview](https://github.com/scarecr0w12/Goblinator/wiki/Lua-preview) |
 | Set up a provider, chat, and control which context or tools it receives | [Assistant](https://github.com/scarecr0w12/Goblinator/wiki/Assistant) |

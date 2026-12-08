@@ -1,4 +1,4 @@
-**Goblinator 0.3.2**
+**Goblinator guides**
 
 - [Wiki home](https://github.com/scarecr0w12/Goblinator/wiki/Home)
 - [Getting started](https://github.com/scarecr0w12/Goblinator/wiki/Getting-started)
@@ -12,6 +12,12 @@
 - [Editing and snippets](https://github.com/scarecr0w12/Goblinator/wiki/Editing-and-snippets)
 - [Worked examples](https://github.com/scarecr0w12/Goblinator/wiki/Worked-examples)
 - [Troubleshooting](https://github.com/scarecr0w12/Goblinator/wiki/Troubleshooting)
+
+**0.4.0-rc.3 preview**
+
+- [GitHub source control](https://github.com/scarecr0w12/Goblinator/wiki/GitHub-source-control)
+- [Publish to CurseForge](https://github.com/scarecr0w12/Goblinator/wiki/Publish-to-CurseForge)
+- [Windows qualification](https://github.com/scarecr0w12/Goblinator/blob/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/windows-0.4.0-rc.3-qualification.md)
 
 **Project**
 

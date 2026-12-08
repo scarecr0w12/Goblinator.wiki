@@ -21,18 +21,11 @@ Open **File → Open Project…** to return to the project picker. For a clean a
 
 [Source builds and Windows packaging](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md)
 
-## Try the RC.3 development preview
+## Try the RC.4 Windows prerelease
 
-The public 0.3.2 download above is the stable release. The development source is on `main`. To reproduce the specific RC.3 qualification build, follow the [Windows build and development-signing instructions](https://github.com/scarecr0w12/Goblinator/blob/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/build-and-release.md). A development signature can show an unknown-publisher warning on Windows. To use the same source revision as the qualification report:
+Download the x64 installer and matching checksum from the [RC.4 release](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.4.0-rc.4). From the download folder, run `Get-FileHash .\Goblinator-Setup-0.4.0-rc.4-x64.exe -Algorithm SHA256` and compare the result with the first field in the checksum file.
 
-```powershell
-git clone https://github.com/scarecr0w12/Goblinator.git
-Set-Location Goblinator
-git switch --detach 54c93cbc873801d6d8914d7e7e6d7c24d74d8a61
-Set-Location spikes/theia-desktop
-npm ci
-npm run package:windows -- -DevelopmentSign
-```
+Close Goblinator before running setup. If you already have RC.3, run the new installer under the same Windows account to upgrade it in place. The release includes the public development certificate. Windows can display an unknown-publisher warning for this self-signed preview.
 
 ![Goblinator's themed Windows setup welcome page](https://raw.githubusercontent.com/scarecr0w12/Goblinator/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/wiki/media/rc3-installer.png)
 

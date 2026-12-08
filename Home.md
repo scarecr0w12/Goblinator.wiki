@@ -8,8 +8,8 @@ Goblinator is a Windows workbench for designing and testing World of Warcraft ad
 | --- | --- |
 | Install, upgrade, or open the bundled sample | [Getting started](https://github.com/scarecr0w12/Goblinator/wiki/Getting-started) |
 | Create an addon, switch projects, or open several addons together | [Projects and workspaces](https://github.com/scarecr0w12/Goblinator/wiki/Projects-and-workspaces) |
-| Stage, commit, pull or push an addon with GitHub (RC.3) | [GitHub source control](https://github.com/scarecr0w12/Goblinator/wiki/GitHub-source-control) |
-| Review and upload an addon release, or update its metadata (RC.3) | [Publish to CurseForge](https://github.com/scarecr0w12/Goblinator/wiki/Publish-to-CurseForge) |
+| Stage, commit, pull or push an addon with GitHub (preview) | [GitHub source control](https://github.com/scarecr0w12/Goblinator/wiki/GitHub-source-control) |
+| Review and upload an addon release, or update its metadata (preview) | [Publish to CurseForge](https://github.com/scarecr0w12/Goblinator/wiki/Publish-to-CurseForge) |
 | Create, move, and wire FrameXML controls | [FrameXML designer](https://github.com/scarecr0w12/Goblinator/wiki/FrameXML-designer) |
 | Run callbacks, slash commands, and simulated startup events | [Lua preview](https://github.com/scarecr0w12/Goblinator/wiki/Lua-preview) |
 | Set up a provider, chat, and control which context or tools it receives | [Assistant](https://github.com/scarecr0w12/Goblinator/wiki/Assistant) |
@@ -22,4 +22,4 @@ Goblinator is a Windows workbench for designing and testing World of Warcraft ad
 
 Screenshots and GIFs show the packaged Windows app at full screen using disposable sample projects. Assistant demonstrations use a local mock model. The examples run in Goblinator's offline simulator.
 
-[Download 0.3.2](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.2) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.2/CHANGELOG.md#032---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)
+[Try RC.4](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.4.0-rc.4) · [Download stable 0.3.2](https://github.com/scarecr0w12/Goblinator/releases/tag/v0.3.2) · [Changelog](https://github.com/scarecr0w12/Goblinator/blob/v0.3.2/CHANGELOG.md#032---2026-12-06) · [Build and release](https://github.com/scarecr0w12/Goblinator/blob/main/docs/build-and-release.md) · [Issues](https://github.com/scarecr0w12/Goblinator/issues) · [Discussions](https://github.com/scarecr0w12/Goblinator/discussions)

@@ -23,10 +23,10 @@ Open **File → Open Project…** to return to the project picker. For a clean a
 
 ## Try the RC.3 development preview
 
-The public 0.3.2 download above is the stable release. To build RC.3 from its tested revision, follow the [Windows build and development-signing instructions](https://github.com/scarecr0w12/Goblinator/blob/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/build-and-release.md). A development signature can show an unknown-publisher warning on Windows. To use the same source revision as the qualification report:
+The public 0.3.2 download above is the stable release. The development source is on `main`. To reproduce the specific RC.3 qualification build, follow the [Windows build and development-signing instructions](https://github.com/scarecr0w12/Goblinator/blob/54c93cbc873801d6d8914d7e7e6d7c24d74d8a61/docs/build-and-release.md). A development signature can show an unknown-publisher warning on Windows. To use the same source revision as the qualification report:
 
 ```powershell
-git clone --branch codex/setup-wizard https://github.com/scarecr0w12/Goblinator.git
+git clone https://github.com/scarecr0w12/Goblinator.git
 Set-Location Goblinator
 git switch --detach 54c93cbc873801d6d8914d7e7e6d7c24d74d8a61
 Set-Location spikes/theia-desktop
